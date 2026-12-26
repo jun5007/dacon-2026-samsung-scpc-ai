@@ -1,6 +1,6 @@
 # 2026 Samsung SCPC AI Challenge
 
-**삼성 SCPC AI 챌린지 1차 예선** · 개인 참가 · 코드 아카이브
+**[1차예선] 2026 Samsung Collegiate Programming Challenge : AI 챌린지** · 개인 참가 · 코드 아카이브
 
 Round 1 harness engineering and structured candidate selection for AI challenge tasks.
 
@@ -14,6 +14,7 @@ Round 1 harness engineering and structured candidate selection for AI challenge 
 | Public | 215위 · 0.8686 |
 | 최종 점수 | Hidden 미공개 |
 | 제출 기록 | 25회 |
+| 대회 기간 | 2026.07.06 ~ 2026.07.12 (1차 예선) |
 | 공개 범위 | 코드 아카이브 |
 
 순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
