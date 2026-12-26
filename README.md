@@ -4,7 +4,7 @@
 
 Round 1 harness engineering and structured candidate selection for AI challenge tasks.
 
-[DACON 대회](https://dacon.io/competitions/official/236730/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236730/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+[DACON 대회](https://dacon.io/competitions/official/236730/overview/) · [데이터](https://dacon.io/competitions/official/236730/data) · [평가 기준](https://dacon.io/competitions/official/236730/overview/evaluation) · [공식 리더보드](https://dacon.io/competitions/official/236730/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
 
 ## 30초 요약 / At a glance
 
@@ -14,6 +14,7 @@ Round 1 harness engineering and structured candidate selection for AI challenge 
 | Public | 215위 · 0.8686 |
 | 최종 점수 | Hidden 미공개 |
 | 제출 기록 | 25회 |
+| 평가 기준 | 공개 과제 700개의 overall 점수 ([공식 설명](https://dacon.io/competitions/official/236730/overview/evaluation)) |
 | 대회 기간 | 2026.07.06 ~ 2026.07.12 (1차 예선) |
 | 공개 범위 | 코드 아카이브 |
 
