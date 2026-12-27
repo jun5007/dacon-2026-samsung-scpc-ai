@@ -38,6 +38,19 @@ flowchart LR
 
 All decisions are rule-based Python. Despite its name, `FixedSLMClient` does not call a language model.
 
+## 개발셋과 공개 점수의 차이 / Dev vs public score
+
+2026-12-27에 보관한 공식 개발셋 120문항으로 `run_dev*.py` 8개를 모두 다시 실행했습니다.
+
+| 평가 | 점수 |
+|---|---:|
+| 개발셋(8개 방식 모두 같음) | 0.9600 |
+| 공개 과제 700개(제출 기록 최고) | 0.8686 |
+
+개발셋 채점 코드는 자연어 응답 항목(가중치 0.04)을 0점으로 두므로 0.96이 받을 수 있는 최고점입니다. 여덟 방식 모두 개발셋을 다 맞혀 어느 방식이 더 나은지 개발셋으로는 가릴 수 없었고, 처음 보는 과제에서는 점수가 낮아졌습니다. 개발셋 정답을 보며 규칙을 고친 방식의 한계입니다. 다시 한다면 개발셋 일부를 따로 떼어 마지막까지 보지 않고 방식 선택에만 쓰겠습니다.
+
+All eight variants reach the 0.96 ceiling on the 120 dev tasks, yet the best public score was 0.8686. Rules tuned on the dev answers did not carry over fully, and the dev set could not rank the variants.
+
 ## 데이터 / Data
 
 | 파일 | 용도 |
@@ -61,7 +74,7 @@ All decisions are rule-based Python. Despite its name, `FixedSLMClient` does not
 
 ## 검증과 한계 / Verification & limitations
 
-33개 Python 파일 구문 검사 통과. 실제 개발셋 및 대회 재실행은 미검증. 1차 예선 결과이며 2차 진출·수상 실적 아님.
+33개 Python 파일 구문 검사 통과. 개발셋 평가는 재실행해 확인했습니다. `make_submission_authority_extension_selector.py`를 다시 실행한 결과는 보관한 Public 0.8686 제출 파일과 바이트 단위로 같습니다. 리더보드 채점 자체는 다시 할 수 없습니다. 1차 예선 결과이며 2차 진출·수상 실적 아님.
 
 ## 기여와 AI 활용 / Contribution
 
