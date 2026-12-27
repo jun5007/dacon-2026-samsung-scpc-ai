@@ -24,7 +24,29 @@ Round 1 harness engineering and structured candidate selection for AI challenge 
 
 Harness Engineering으로 여러 후보 선택 방식을 구현하고 개발 데이터 평가·제출 형식 검사를 수행하는 실험 기록입니다.
 
-공식 task JSONL → Harness 후보 선택 → 개발셋 평가 → 제출 payload 및 JSON schema 검증 → CSV
+```mermaid
+flowchart LR
+  A["과제 JSONL<br/>질문·기록·객체"] --> B["신호 추출<br/>동의·보안·대상 모호성 등"]
+  B --> C["핵심 객체와<br/>전달 대상 선택"]
+  C --> D["처리 방식 결정<br/>진행·수정·질문·보류"]
+  D --> E["공개 범위·정책·<br/>실행 계획 생성"]
+  E --> F["개발셋 채점"]
+  E --> G["JSON schema 검증<br/>제출 CSV"]
+```
+
+신호 추출과 판단은 모두 Python 규칙으로 처리합니다. 코드의 `FixedSLMClient`는 이름과 달리 실제 언어 모델을 호출하지 않습니다.
+
+All decisions are rule-based Python. Despite its name, `FixedSLMClient` does not call a language model.
+
+## 데이터 / Data
+
+| 파일 | 용도 |
+|---|---|
+| `dev_tasks.jsonl`, `dev_answers.json` | 개발셋 과제와 정답 |
+| `screening_tasks.jsonl` | 제출할 과제 |
+| `submission_schema.json` | 제출 형식 검사 |
+
+출처는 [DACON 대회 데이터](https://dacon.io/competitions/official/236730/data)이며 저장소에는 포함하지 않습니다.
 
 ## 코드 및 문서 / Repository guide
 
@@ -40,6 +62,12 @@ Harness Engineering으로 여러 후보 선택 방식을 구현하고 개발 데
 ## 검증과 한계 / Verification & limitations
 
 33개 Python 파일 구문 검사 통과. 실제 개발셋 및 대회 재실행은 미검증. 1차 예선 결과이며 2차 진출·수상 실적 아님.
+
+## 기여와 AI 활용 / Contribution
+
+개인 참가 프로젝트입니다. 대회 중 하네스 코드 작성과 실험에 GPT와 Codex를 사용했습니다. 대회가 끝난 뒤 저장소 문서 정리에는 Claude를 사용했습니다.
+
+Individual entry. GPT and Codex were used to write harness code and run experiments. Claude was used for repository documentation after the competition.
 
 ## 공개 원칙 / Data & licensing
 
