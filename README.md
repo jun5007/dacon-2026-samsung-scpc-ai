@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # 2026 Samsung SCPC AI Challenge
 
 **[1차예선] 2026 Samsung Collegiate Programming Challenge : AI 챌린지** · 개인 참가 · 코드 아카이브
